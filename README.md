@@ -33,3 +33,4 @@
 | 31 | [Maximum Subarray With Equal Products](./LeetCode/Easy/Maximum%20Subarray%20With%20Equal%20Products) | [LeetCode](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Easy | 24 Nov 2026 | 11:42 am |
 | 32 | [Excel Sheet Column Title](./LeetCode/Easy/Excel%20Sheet%20Column%20Title) | [LeetCode](https://leetcode.com/problems/excel-sheet-column-title/) | Easy | 27 Nov 2026 | 03:53 pm |
 | 33 | [Best Time to Buy and Sell Stock](./LeetCode/Easy/Best%20Time%20to%20Buy%20and%20Sell%20Stock) | [LeetCode](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | 28 Nov 2026 | 06:17 pm |
+| 34 | [Valid Palindrome](./LeetCode/Easy/Valid%20Palindrome) | [LeetCode](https://leetcode.com/problems/valid-palindrome/) | Easy | 30 Nov 2026 | 09:12 pm |
