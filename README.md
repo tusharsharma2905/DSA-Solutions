@@ -34,3 +34,4 @@
 | 32 | [Excel Sheet Column Title](./LeetCode/Easy/Excel%20Sheet%20Column%20Title) | [LeetCode](https://leetcode.com/problems/excel-sheet-column-title/) | Easy | 27 Nov 2026 | 03:53 pm |
 | 33 | [Best Time to Buy and Sell Stock](./LeetCode/Easy/Best%20Time%20to%20Buy%20and%20Sell%20Stock) | [LeetCode](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | 28 Nov 2026 | 06:17 pm |
 | 34 | [Valid Palindrome](./LeetCode/Easy/Valid%20Palindrome) | [LeetCode](https://leetcode.com/problems/valid-palindrome/) | Easy | 30 Nov 2026 | 09:12 pm |
+| 35 | [Intersection of Multiple Arrays](./LeetCode/Easy/Intersection%20of%20Multiple%20Arrays) | [LeetCode](https://leetcode.com/problems/intersection-of-multiple-arrays/) | Easy | 01 Dec 2026 | 09:02 pm |
