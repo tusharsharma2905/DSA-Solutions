@@ -1,12 +1,12 @@
 {
-  "totalSolved": 35,
-  "currentStreak": 2,
+  "totalSolved": 36,
+  "currentStreak": 1,
   "maxStreak": 26,
-  "lastSyncDate": "2026-12-01",
+  "lastSyncDate": "2026-12-05",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 19,
-    "medium": 16,
+    "medium": 17,
     "hard": 0,
     "basic": 0
   },
@@ -45,7 +45,8 @@
     "LeetCode_Excel_Sheet_Column_Title": true,
     "LeetCode_Best_Time_to_Buy_and_Sell_Stock": true,
     "LeetCode_Valid_Palindrome": true,
-    "LeetCode_Intersection_of_Multiple_Arrays": true
+    "LeetCode_Intersection_of_Multiple_Arrays": true,
+    "LeetCode_Rotate_Array": true
   },
   "activityHistory": {
     "2026-10-27": 1,
@@ -79,9 +80,10 @@
     "2026-11-27": 1,
     "2026-11-28": 1,
     "2026-11-30": 1,
-    "2026-12-01": 1
+    "2026-12-01": 1,
+    "2026-12-05": 1
   },
   "todayProblems": [
-    "Intersection of Multiple Arrays"
+    "Rotate Array"
   ]
 }

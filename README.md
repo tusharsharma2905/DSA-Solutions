@@ -35,3 +35,4 @@
 | 33 | [Best Time to Buy and Sell Stock](./LeetCode/Easy/Best%20Time%20to%20Buy%20and%20Sell%20Stock) | [LeetCode](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | 28 Nov 2026 | 06:17 pm |
 | 34 | [Valid Palindrome](./LeetCode/Easy/Valid%20Palindrome) | [LeetCode](https://leetcode.com/problems/valid-palindrome/) | Easy | 30 Nov 2026 | 09:12 pm |
 | 35 | [Intersection of Multiple Arrays](./LeetCode/Easy/Intersection%20of%20Multiple%20Arrays) | [LeetCode](https://leetcode.com/problems/intersection-of-multiple-arrays/) | Easy | 01 Dec 2026 | 09:02 pm |
+| 36 | [Rotate Array](./LeetCode/Medium/Rotate%20Array) | [LeetCode](https://leetcode.com/problems/rotate-array/) | Medium | 05 Dec 2026 | 02:13 pm |
