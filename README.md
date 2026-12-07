@@ -37,3 +37,4 @@
 | 35 | [Intersection of Multiple Arrays](./LeetCode/Easy/Intersection%20of%20Multiple%20Arrays) | [LeetCode](https://leetcode.com/problems/intersection-of-multiple-arrays/) | Easy | 01 Dec 2026 | 09:02 pm |
 | 36 | [Rotate Array](./LeetCode/Medium/Rotate%20Array) | [LeetCode](https://leetcode.com/problems/rotate-array/) | Medium | 05 Dec 2026 | 02:13 pm |
 | 37 | [Non-decreasing Array](./LeetCode/Medium/Non-decreasing%20Array) | [LeetCode](https://leetcode.com/problems/non-decreasing-array/) | Medium | 05 Dec 2026 | 02:33 pm |
+| 38 | [Find Pivot Index](./LeetCode/Easy/Find%20Pivot%20Index) | [LeetCode](https://leetcode.com/problems/find-pivot-index/) | Easy | 07 Dec 2026 | 06:51 pm |
