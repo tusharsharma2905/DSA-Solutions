@@ -39,3 +39,4 @@
 | 37 | [Non-decreasing Array](./LeetCode/Medium/Non-decreasing%20Array) | [LeetCode](https://leetcode.com/problems/non-decreasing-array/) | Medium | 05 Dec 2026 | 02:33 pm |
 | 38 | [Find Pivot Index](./LeetCode/Easy/Find%20Pivot%20Index) | [LeetCode](https://leetcode.com/problems/find-pivot-index/) | Easy | 07 Dec 2026 | 06:51 pm |
 | 39 | [Richest Customer Wealth](./LeetCode/Easy/Richest%20Customer%20Wealth) | [LeetCode](https://leetcode.com/problems/richest-customer-wealth/) | Easy | 07 Dec 2026 | 06:56 pm |
+| 40 | [Toeplitz Matrix](./LeetCode/Easy/Toeplitz%20Matrix) | [LeetCode](https://leetcode.com/problems/toeplitz-matrix/) | Easy | 08 Dec 2026 | 11:41 pm |
