@@ -1,11 +1,11 @@
 {
-  "totalSolved": 41,
+  "totalSolved": 42,
   "currentStreak": 3,
   "maxStreak": 26,
   "lastSyncDate": "2026-12-09",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
-    "easy": 23,
+    "easy": 24,
     "medium": 18,
     "hard": 0,
     "basic": 0
@@ -51,7 +51,8 @@
     "LeetCode_Find_Pivot_Index": true,
     "LeetCode_Richest_Customer_Wealth": true,
     "LeetCode_Toeplitz_Matrix": true,
-    "LeetCode_Matrix_Diagonal_Sum": true
+    "LeetCode_Matrix_Diagonal_Sum": true,
+    "LeetCode_Count_Negative_Numbers_in_a_Sorted_Matrix": true
   },
   "activityHistory": {
     "2026-10-27": 1,
@@ -89,9 +90,10 @@
     "2026-12-05": 2,
     "2026-12-07": 2,
     "2026-12-08": 1,
-    "2026-12-09": 1
+    "2026-12-09": 2
   },
   "todayProblems": [
-    "Matrix Diagonal Sum"
+    "Matrix Diagonal Sum",
+    "Count Negative Numbers in a Sorted Matrix"
   ]
 }

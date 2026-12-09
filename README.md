@@ -41,3 +41,4 @@
 | 39 | [Richest Customer Wealth](./LeetCode/Easy/Richest%20Customer%20Wealth) | [LeetCode](https://leetcode.com/problems/richest-customer-wealth/) | Easy | 07 Dec 2026 | 06:56 pm |
 | 40 | [Toeplitz Matrix](./LeetCode/Easy/Toeplitz%20Matrix) | [LeetCode](https://leetcode.com/problems/toeplitz-matrix/) | Easy | 08 Dec 2026 | 11:41 pm |
 | 41 | [Matrix Diagonal Sum](./LeetCode/Easy/Matrix%20Diagonal%20Sum) | [LeetCode](https://leetcode.com/problems/matrix-diagonal-sum/) | Easy | 09 Dec 2026 | 12:01 pm |
+| 42 | [Count Negative Numbers in a Sorted Matrix](./LeetCode/Easy/Count%20Negative%20Numbers%20in%20a%20Sorted%20Matrix) | [LeetCode](https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/) | Easy | 09 Dec 2026 | 12:12 pm |
