@@ -1,12 +1,12 @@
 {
-  "totalSolved": 42,
-  "currentStreak": 3,
+  "totalSolved": 43,
+  "currentStreak": 4,
   "maxStreak": 26,
-  "lastSyncDate": "2026-12-09",
-  "todayCount": 2,
+  "lastSyncDate": "2026-12-10",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 24,
-    "medium": 18,
+    "medium": 19,
     "hard": 0,
     "basic": 0
   },
@@ -52,7 +52,8 @@
     "LeetCode_Richest_Customer_Wealth": true,
     "LeetCode_Toeplitz_Matrix": true,
     "LeetCode_Matrix_Diagonal_Sum": true,
-    "LeetCode_Count_Negative_Numbers_in_a_Sorted_Matrix": true
+    "LeetCode_Count_Negative_Numbers_in_a_Sorted_Matrix": true,
+    "LeetCode_Jump_Game_II": true
   },
   "activityHistory": {
     "2026-10-27": 1,
@@ -90,10 +91,10 @@
     "2026-12-05": 2,
     "2026-12-07": 2,
     "2026-12-08": 1,
-    "2026-12-09": 2
+    "2026-12-09": 2,
+    "2026-12-10": 1
   },
   "todayProblems": [
-    "Matrix Diagonal Sum",
-    "Count Negative Numbers in a Sorted Matrix"
+    "Jump Game II"
   ]
 }
