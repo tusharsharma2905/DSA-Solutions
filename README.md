@@ -45,3 +45,4 @@
 | 43 | [Jump Game II](./LeetCode/Medium/Jump%20Game%20II) | [LeetCode](https://leetcode.com/problems/jump-game-ii/) | Medium | 10 Dec 2026 | 03:40 pm |
 | 44 | [Reshape the Matrix](./LeetCode/Easy/Reshape%20the%20Matrix) | [LeetCode](https://leetcode.com/problems/reshape-the-matrix/) | Easy | 11 Dec 2026 | 04:10 pm |
 | 45 | [Flipping an Image](./LeetCode/Easy/Flipping%20an%20Image) | [LeetCode](https://leetcode.com/problems/flipping-an-image/) | Easy | 11 Dec 2026 | 04:36 pm |
+| 46 | [Convert 1D Array Into 2D Array](./LeetCode/Easy/Convert%201D%20Array%20Into%202D%20Array) | [LeetCode](https://leetcode.com/problems/convert-1d-array-into-2d-array/) | Easy | 11 Dec 2026 | 04:40 pm |
