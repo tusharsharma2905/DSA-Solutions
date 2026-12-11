@@ -43,3 +43,4 @@
 | 41 | [Matrix Diagonal Sum](./LeetCode/Easy/Matrix%20Diagonal%20Sum) | [LeetCode](https://leetcode.com/problems/matrix-diagonal-sum/) | Easy | 09 Dec 2026 | 12:01 pm |
 | 42 | [Count Negative Numbers in a Sorted Matrix](./LeetCode/Easy/Count%20Negative%20Numbers%20in%20a%20Sorted%20Matrix) | [LeetCode](https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/) | Easy | 09 Dec 2026 | 12:12 pm |
 | 43 | [Jump Game II](./LeetCode/Medium/Jump%20Game%20II) | [LeetCode](https://leetcode.com/problems/jump-game-ii/) | Medium | 10 Dec 2026 | 03:40 pm |
+| 44 | [Reshape the Matrix](./LeetCode/Easy/Reshape%20the%20Matrix) | [LeetCode](https://leetcode.com/problems/reshape-the-matrix/) | Easy | 11 Dec 2026 | 04:10 pm |
