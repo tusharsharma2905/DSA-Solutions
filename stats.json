@@ -1,12 +1,12 @@
 {
-  "totalSolved": 46,
-  "currentStreak": 5,
+  "totalSolved": 47,
+  "currentStreak": 6,
   "maxStreak": 26,
-  "lastSyncDate": "2026-12-11",
-  "todayCount": 3,
+  "lastSyncDate": "2026-12-12",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 27,
-    "medium": 19,
+    "medium": 20,
     "hard": 0,
     "basic": 0
   },
@@ -56,7 +56,8 @@
     "LeetCode_Jump_Game_II": true,
     "LeetCode_Reshape_the_Matrix": true,
     "LeetCode_Flipping_an_Image": true,
-    "LeetCode_Convert_1D_Array_Into_2D_Array": true
+    "LeetCode_Convert_1D_Array_Into_2D_Array": true,
+    "LeetCode_Set_Matrix_Zeroes": true
   },
   "activityHistory": {
     "2026-10-27": 1,
@@ -96,11 +97,10 @@
     "2026-12-08": 1,
     "2026-12-09": 2,
     "2026-12-10": 1,
-    "2026-12-11": 3
+    "2026-12-11": 3,
+    "2026-12-12": 1
   },
   "todayProblems": [
-    "Reshape the Matrix",
-    "Flipping an Image",
-    "Convert 1D Array Into 2D Array"
+    "Set Matrix Zeroes"
   ]
 }
