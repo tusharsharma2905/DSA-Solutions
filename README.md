@@ -47,3 +47,4 @@
 | 45 | [Flipping an Image](./LeetCode/Easy/Flipping%20an%20Image) | [LeetCode](https://leetcode.com/problems/flipping-an-image/) | Easy | 11 Dec 2026 | 04:36 pm |
 | 46 | [Convert 1D Array Into 2D Array](./LeetCode/Easy/Convert%201D%20Array%20Into%202D%20Array) | [LeetCode](https://leetcode.com/problems/convert-1d-array-into-2d-array/) | Easy | 11 Dec 2026 | 04:40 pm |
 | 47 | [Set Matrix Zeroes](./LeetCode/Medium/Set%20Matrix%20Zeroes) | [LeetCode](https://leetcode.com/problems/set-matrix-zeroes/) | Medium | 12 Dec 2026 | 01:08 pm |
+| 48 | [Replace All Digits with Characters](./LeetCode/Easy/Replace%20All%20Digits%20with%20Characters) | [LeetCode](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | 13 Dec 2026 | 05:25 pm |
