@@ -48,3 +48,4 @@
 | 46 | [Convert 1D Array Into 2D Array](./LeetCode/Easy/Convert%201D%20Array%20Into%202D%20Array) | [LeetCode](https://leetcode.com/problems/convert-1d-array-into-2d-array/) | Easy | 11 Dec 2026 | 04:40 pm |
 | 47 | [Set Matrix Zeroes](./LeetCode/Medium/Set%20Matrix%20Zeroes) | [LeetCode](https://leetcode.com/problems/set-matrix-zeroes/) | Medium | 12 Dec 2026 | 01:08 pm |
 | 48 | [Replace All Digits with Characters](./LeetCode/Easy/Replace%20All%20Digits%20with%20Characters) | [LeetCode](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | 13 Dec 2026 | 05:25 pm |
+| 49 | [Search a 2D Matrix](./LeetCode/Medium/Search%20a%202D%20Matrix) | [LeetCode](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | 14 Dec 2026 | 03:21 pm |
