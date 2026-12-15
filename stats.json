@@ -1,12 +1,12 @@
 {
-  "totalSolved": 49,
-  "currentStreak": 8,
+  "totalSolved": 50,
+  "currentStreak": 9,
   "maxStreak": 26,
-  "lastSyncDate": "2026-12-14",
+  "lastSyncDate": "2026-12-15",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 28,
-    "medium": 21,
+    "medium": 22,
     "hard": 0,
     "basic": 0
   },
@@ -59,7 +59,8 @@
     "LeetCode_Convert_1D_Array_Into_2D_Array": true,
     "LeetCode_Set_Matrix_Zeroes": true,
     "LeetCode_Replace_All_Digits_with_Characters": true,
-    "LeetCode_Search_a_2D_Matrix": true
+    "LeetCode_Search_a_2D_Matrix": true,
+    "LeetCode_Word_Search": true
   },
   "activityHistory": {
     "2026-10-27": 1,
@@ -102,9 +103,10 @@
     "2026-12-11": 3,
     "2026-12-12": 1,
     "2026-12-13": 1,
-    "2026-12-14": 1
+    "2026-12-14": 1,
+    "2026-12-15": 1
   },
   "todayProblems": [
-    "Search a 2D Matrix"
+    "Word Search"
   ]
 }
