@@ -51,3 +51,4 @@
 | 49 | [Search a 2D Matrix](./LeetCode/Medium/Search%20a%202D%20Matrix) | [LeetCode](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | 14 Dec 2026 | 03:21 pm |
 | 50 | [Word Search](./LeetCode/Medium/Word%20Search) | [LeetCode](https://leetcode.com/problems/word-search/) | Medium | 15 Dec 2026 | 05:50 pm |
 | 51 | [Find the Duplicate Number](./LeetCode/Medium/Find%20the%20Duplicate%20Number) | [LeetCode](https://leetcode.com/problems/find-the-duplicate-number/) | Medium | 19 Dec 2026 | 11:46 pm |
+| 52 | [Sum of Subarray Ranges](./LeetCode/Medium/Sum%20of%20Subarray%20Ranges) | [LeetCode](https://leetcode.com/problems/sum-of-subarray-ranges/) | Medium | 20 Dec 2026 | 07:56 pm |
