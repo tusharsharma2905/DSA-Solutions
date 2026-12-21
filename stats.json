@@ -1,12 +1,12 @@
 {
-  "totalSolved": 52,
-  "currentStreak": 2,
+  "totalSolved": 53,
+  "currentStreak": 3,
   "maxStreak": 26,
-  "lastSyncDate": "2026-12-20",
+  "lastSyncDate": "2026-12-21",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 28,
-    "medium": 24,
+    "medium": 25,
     "hard": 0,
     "basic": 0
   },
@@ -62,7 +62,8 @@
     "LeetCode_Search_a_2D_Matrix": true,
     "LeetCode_Word_Search": true,
     "LeetCode_Find_the_Duplicate_Number": true,
-    "LeetCode_Sum_of_Subarray_Ranges": true
+    "LeetCode_Sum_of_Subarray_Ranges": true,
+    "LeetCode_Shortest_Unsorted_Continuous_Subarray": true
   },
   "activityHistory": {
     "2026-10-27": 1,
@@ -108,9 +109,10 @@
     "2026-12-14": 1,
     "2026-12-15": 1,
     "2026-12-19": 1,
-    "2026-12-20": 1
+    "2026-12-20": 1,
+    "2026-12-21": 1
   },
   "todayProblems": [
-    "Sum of Subarray Ranges"
+    "Shortest Unsorted Continuous Subarray"
   ]
 }
