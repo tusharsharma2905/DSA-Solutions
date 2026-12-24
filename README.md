@@ -54,3 +54,4 @@
 | 52 | [Sum of Subarray Ranges](./LeetCode/Medium/Sum%20of%20Subarray%20Ranges) | [LeetCode](https://leetcode.com/problems/sum-of-subarray-ranges/) | Medium | 20 Dec 2026 | 07:56 pm |
 | 53 | [Shortest Unsorted Continuous Subarray](./LeetCode/Medium/Shortest%20Unsorted%20Continuous%20Subarray) | [LeetCode](https://leetcode.com/problems/shortest-unsorted-continuous-subarray/) | Medium | 21 Dec 2026 | 03:21 pm |
 | 54 | [Jump Game](./LeetCode/Medium/Jump%20Game) | [LeetCode](https://leetcode.com/problems/jump-game/) | Medium | 23 Dec 2026 | 11:01 am |
+| 55 | [Bulb Switcher](./LeetCode/Medium/Bulb%20Switcher) | [LeetCode](https://leetcode.com/problems/bulb-switcher/) | Medium | 24 Dec 2026 | 10:56 pm |
