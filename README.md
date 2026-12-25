@@ -55,3 +55,4 @@
 | 53 | [Shortest Unsorted Continuous Subarray](./LeetCode/Medium/Shortest%20Unsorted%20Continuous%20Subarray) | [LeetCode](https://leetcode.com/problems/shortest-unsorted-continuous-subarray/) | Medium | 21 Dec 2026 | 03:21 pm |
 | 54 | [Jump Game](./LeetCode/Medium/Jump%20Game) | [LeetCode](https://leetcode.com/problems/jump-game/) | Medium | 23 Dec 2026 | 11:01 am |
 | 55 | [Bulb Switcher](./LeetCode/Medium/Bulb%20Switcher) | [LeetCode](https://leetcode.com/problems/bulb-switcher/) | Medium | 24 Dec 2026 | 10:56 pm |
+| 56 | [Bulb Switcher II](./LeetCode/Medium/Bulb%20Switcher%20II) | [LeetCode](https://leetcode.com/problems/bulb-switcher-ii/) | Medium | 25 Dec 2026 | 03:51 pm |
