@@ -56,3 +56,4 @@
 | 54 | [Jump Game](./LeetCode/Medium/Jump%20Game) | [LeetCode](https://leetcode.com/problems/jump-game/) | Medium | 23 Dec 2026 | 11:01 am |
 | 55 | [Bulb Switcher](./LeetCode/Medium/Bulb%20Switcher) | [LeetCode](https://leetcode.com/problems/bulb-switcher/) | Medium | 24 Dec 2026 | 10:56 pm |
 | 56 | [Bulb Switcher II](./LeetCode/Medium/Bulb%20Switcher%20II) | [LeetCode](https://leetcode.com/problems/bulb-switcher-ii/) | Medium | 25 Dec 2026 | 03:51 pm |
+| 57 | [Minimum Lights to Illuminate a Road](./LeetCode/Medium/Minimum%20Lights%20to%20Illuminate%20a%20Road) | [LeetCode](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium | 28 Dec 2026 | 03:15 pm |
