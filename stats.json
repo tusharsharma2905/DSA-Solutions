@@ -1,11 +1,11 @@
 {
-  "totalSolved": 57,
+  "totalSolved": 58,
   "currentStreak": 1,
   "maxStreak": 26,
-  "lastSyncDate": "2026-12-28",
+  "lastSyncDate": "2026-12-30",
   "todayCount": 1,
   "difficultyCounts": {
-    "easy": 28,
+    "easy": 29,
     "medium": 29,
     "hard": 0,
     "basic": 0
@@ -67,7 +67,8 @@
     "LeetCode_Jump_Game": true,
     "LeetCode_Bulb_Switcher": true,
     "LeetCode_Bulb_Switcher_II": true,
-    "LeetCode_Minimum_Lights_to_Illuminate_a_Road": true
+    "LeetCode_Minimum_Lights_to_Illuminate_a_Road": true,
+    "LeetCode_Kth_Distinct_String_in_an_Array": true
   },
   "activityHistory": {
     "2026-10-27": 1,
@@ -118,9 +119,10 @@
     "2026-12-23": 1,
     "2026-12-24": 1,
     "2026-12-25": 1,
-    "2026-12-28": 1
+    "2026-12-28": 1,
+    "2026-12-30": 1
   },
   "todayProblems": [
-    "Minimum Lights to Illuminate a Road"
+    "Kth Distinct String in an Array"
   ]
 }
