@@ -58,3 +58,4 @@
 | 56 | [Bulb Switcher II](./LeetCode/Medium/Bulb%20Switcher%20II) | [LeetCode](https://leetcode.com/problems/bulb-switcher-ii/) | Medium | 25 Dec 2026 | 03:51 pm |
 | 57 | [Minimum Lights to Illuminate a Road](./LeetCode/Medium/Minimum%20Lights%20to%20Illuminate%20a%20Road) | [LeetCode](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium | 28 Dec 2026 | 03:15 pm |
 | 58 | [Kth Distinct String in an Array](./LeetCode/Easy/Kth%20Distinct%20String%20in%20an%20Array) | [LeetCode](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | 30 Dec 2026 | 10:16 pm |
+| 59 | [Find Center of Star Graph](./LeetCode/Easy/Find%20Center%20of%20Star%20Graph) | [LeetCode](https://leetcode.com/problems/find-center-of-star-graph/) | Easy | 31 Dec 2026 | 06:01 pm |
