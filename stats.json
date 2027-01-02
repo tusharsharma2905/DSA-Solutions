@@ -1,12 +1,12 @@
 {
-  "totalSolved": 61,
+  "totalSolved": 62,
   "currentStreak": 4,
   "maxStreak": 26,
   "lastSyncDate": "2027-01-02",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 32,
-    "medium": 29,
+    "medium": 30,
     "hard": 0,
     "basic": 0
   },
@@ -71,7 +71,8 @@
     "LeetCode_Kth_Distinct_String_in_an_Array": true,
     "LeetCode_Find_Center_of_Star_Graph": true,
     "LeetCode_First_Bad_Version": true,
-    "LeetCode_Second_Largest_Digit_in_a_String": true
+    "LeetCode_Second_Largest_Digit_in_a_String": true,
+    "LeetCode_Valid_Triangle_Number": true
   },
   "activityHistory": {
     "2026-10-27": 1,
@@ -126,9 +127,10 @@
     "2026-12-30": 1,
     "2026-12-31": 1,
     "2027-01-01": 1,
-    "2027-01-02": 1
+    "2027-01-02": 2
   },
   "todayProblems": [
-    "Second Largest Digit in a String"
+    "Second Largest Digit in a String",
+    "Valid Triangle Number"
   ]
 }
